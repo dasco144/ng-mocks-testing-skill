@@ -274,4 +274,4 @@ Reference files in this skill:
 - `references/cheatsheet.md` — one-page API reference for `MockBuilder`, `MockRender`, `MockProvider`, `MockInstance`, and the most-used `ngMocks.*` helpers.
 - `references/patterns.md` — recipes for common situations: child components, signals-based Store, forms, routing, guards/resolvers, HTTP interceptors.
 
-Test-naming conventions (`it('should … when …')`, describe block rules, AAA) live in the `readable-tests` skill and in `.claude/rules/testing.md`. This skill is about **what framework APIs to use**; follow the naming rules separately.
+Test-naming conventions (`it('should … when …')`, describe block rules, AAA) live in the `readable-tests` skill. This skill is about **what framework APIs to use**; follow the naming rules separately.

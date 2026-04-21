@@ -73,12 +73,10 @@ After installing, restart Claude Code or run `/reload-plugins`.
 ```
 ng-mocks/
 ├── SKILL.md                        # Main skill (API, skeletons, patterns)
-├── references/
-│   ├── cheatsheet.md               # Quick API reference
-│   ├── effects.md                  # NgRx effects testing guide
-│   └── patterns.md                 # Common ng-mocks patterns
-└── rules/
-    └── testing.md                  # Project-wide testing conventions
+└── references/
+    ├── cheatsheet.md               # Quick API reference
+    ├── effects.md                  # NgRx effects testing guide
+    └── patterns.md                 # Common ng-mocks patterns
 
 readable-tests/
 ├── SKILL.md                        # Main skill (naming, AAA, assertions)
